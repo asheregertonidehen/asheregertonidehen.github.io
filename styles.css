@@ -143,7 +143,6 @@ strong { color: var(--ink); font-weight: 500; }
 
 .plain-list li { padding: 0 0 16px; }
 .plain-list li:last-child { padding-bottom: 0; }
-.plain-list .award-with-link { display: grid; grid-template-columns: 1fr auto; gap: 18px; align-items: start; }
 
 footer { display: flex; justify-content: space-between; padding: 18px 32px; color: var(--muted); font-size: inherit; }
 footer p { margin: 0; }
